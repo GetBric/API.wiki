@@ -1,4 +1,3 @@
-* [[General]]
 * [[Tokens]]
 * [[Companies]]
 * [[Company Users]]
