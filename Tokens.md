@@ -45,3 +45,24 @@ After creating a token, you will then need to encode your token secret in the sa
     }
   ]
 }
+```
+## Token Destroy
+- Route: /tokens/id
+- Method: DELETE
+- Expected Response:
+
+ 
+```
+{
+  "tokens": {
+    "id": 92,
+    "link": "http://api.getbric.com/v1/tokens/92",
+    "secret": "8b6ddbef46676fa799d68bc9e2961f9b4912b57d",
+    "user": {
+      "email": "products@appendto.com"
+    },
+    "created_at": "2016-04-12T16:00:58.150-04:00",
+    "updated_at": "2016-04-12T16:00:58.150-04:00"
+  }
+}
+```
