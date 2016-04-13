@@ -36,11 +36,6 @@
         "id": 1070822808,
         "link": "http://api.getbric.com/v1/clients/1070822808",
         "name": "Amazon"
-      },
-      {
-        "id": 1070822779,
-        "link": "http://api.getbric.com/v1/clients/1070822779",
-        "name": "Google"
       }
     ],
     "people": [
@@ -146,86 +141,6 @@
         "link": "http://api.getbric.com/v1/time_blocks/980190985",
         "start_date": "2016-03-22",
         "end_date": "2016-03-23"
-      },
-      {
-        "id": 980190962,
-        "link": "http://api.getbric.com/v1/time_blocks/980190962"
-      },
-      {
-        "id": 298486374,
-        "link": "http://api.getbric.com/v1/time_blocks/298486374"
-      },
-      {
-        "id": 980190967,
-        "link": "http://api.getbric.com/v1/time_blocks/980190967",
-        "start_date": "2016-04-04",
-        "end_date": "2016-04-04"
-      },
-      {
-        "id": 980190968,
-        "link": "http://api.getbric.com/v1/time_blocks/980190968",
-        "person_id": 1062390216,
-        "start_date": "2016-03-29",
-        "end_date": "2016-03-29"
-      },
-      {
-        "id": 980190969,
-        "link": "http://api.getbric.com/v1/time_blocks/980190969",
-        "person_id": 1062390216,
-        "start_date": "2016-03-28",
-        "end_date": "2016-03-28"
-      },
-      {
-        "id": 980190970,
-        "link": "http://api.getbric.com/v1/time_blocks/980190970",
-        "start_date": "2016-03-29",
-        "end_date": "2016-03-30"
-      },
-      {
-        "id": 980190971,
-        "link": "http://api.getbric.com/v1/time_blocks/980190971",
-        "start_date": "2016-03-30",
-        "end_date": "2016-03-30"
-      },
-      {
-        "id": 980190972,
-        "link": "http://api.getbric.com/v1/time_blocks/980190972",
-        "start_date": "2016-04-07",
-        "end_date": "2016-04-07"
-      },
-      {
-        "id": 980190973,
-        "link": "http://api.getbric.com/v1/time_blocks/980190973",
-        "person_id": 1062390216,
-        "start_date": "2016-03-25",
-        "end_date": "2016-03-25"
-      },
-      {
-        "id": 980190974,
-        "link": "http://api.getbric.com/v1/time_blocks/980190974",
-        "person_id": 1062390216,
-        "start_date": "2016-04-19",
-        "end_date": "2016-04-20"
-      },
-      {
-        "id": 980190975,
-        "link": "http://api.getbric.com/v1/time_blocks/980190975",
-        "person_id": 1062390216,
-        "start_date": "2016-04-06",
-        "end_date": "2016-04-06"
-      },
-      {
-        "id": 980190976,
-        "link": "http://api.getbric.com/v1/time_blocks/980190976",
-        "start_date": "2016-03-22",
-        "end_date": "2016-03-23"
-      },
-      {
-        "id": 980190964,
-        "link": "http://api.getbric.com/v1/time_blocks/980190964",
-        "person_id": 1062390216,
-        "start_date": "2016-01-29",
-        "end_date": "2016-02-03"
       }
     ],
     "tokens": [
