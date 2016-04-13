@@ -5,28 +5,6 @@
 
  
 ```
-
-```
-
-## Company Update
-- Route: /companies/company-name
-- Method: PATCH
-- Allowed Fields:
-    * name
-    * timezone (Allowed parameters found in left column at http://www.rubydoc.info/docs/rails/2.3.8/ActiveSupport/TimeZone)
-    * address
-    * city
-    * state
-    * zip
-    * country
-    * billable_hours
-    * billing_rate
-    * work_days (Allowed parameters: any of the days of the week, separated by a comma i.e. Monday,Tuesday,Wednesday,Thursday,Friday)
-    * week_start_day (Allowed parameters: any one of the days of the week i.e. Monday)
-- Expected Response:
-
- 
-```
 {
   "companies": {
     "id": 226654575,
@@ -929,4 +907,26 @@
     "updated_at": "2016-04-13T13:25:53.740-04:00"
   }
 }
+```
+
+## Company Update
+- Route: /companies/company-name
+- Method: PATCH
+- Allowed Fields:
+    * name
+    * timezone (Allowed parameters found in left column at http://www.rubydoc.info/docs/rails/2.3.8/ActiveSupport/TimeZone)
+    * address
+    * city
+    * state
+    * zip
+    * country
+    * billable_hours
+    * billing_rate
+    * work_days (Allowed parameters: any of the days of the week, separated by a comma i.e. Monday,Tuesday,Wednesday,Thursday,Friday)
+    * week_start_day (Allowed parameters: any one of the days of the week i.e. Monday)
+- Expected Response:
+
+ 
+```
+
 ```
