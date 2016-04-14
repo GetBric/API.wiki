@@ -2,7 +2,6 @@
 - Route: /person_roles
 - Method: GET
 - Expected Response:
-
 ```
 {
   "person_roles": [
@@ -54,7 +53,6 @@
 }
 ```
 
-
 ## Person Role Create
 - Route: /person_roles
 - Method: POST
@@ -85,7 +83,6 @@
 - Route: /person_roles/id
 - Method: GET
 - Expected Response:
-
 ```
 {
   "person_roles": {
@@ -133,7 +130,6 @@
     * billing_rate (per hour)
     * billable_hours (per week)
 - Expected Response:
-
 ```
 {
   "person_roles": {
@@ -154,7 +150,6 @@
 - Route: /person_roles/id
 - Method: DELETE
 - Expected Response:
-
 ```
 {
   "person_roles": {
