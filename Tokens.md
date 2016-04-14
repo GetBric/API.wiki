@@ -3,20 +3,18 @@
 - Method: POST
 - Data Required: You need to Base64 encode your Bric email and password separated by a colon. So if you log in to Bric with `example@test.com` and a password of `ilovebric44`, you will want to encode the string `example@test.com:ilovebric44`. That encoded string needs to be passed in the Authorization header with the word 'Basic' prepended to it, so you'll use something that looks like `Basic ZXhhbXBsZUB0ZXN0LmNvbTppbG92ZWJyaWM0NA==` except with your encoded string.  You also need to pass a Company header with the name of the subdomain you use with Bric.  
 - Expected Response:
-
- 
 ```
 {
-    "tokens": {
-        "id": 90,
-        "link": "http://api.getbric.com/v1/tokens/90",
-        "secret": "89430349496a6920ad336bb51f14b641467d0360",
-        "user": {
-            "email": "test@test.com"
-        },
-        "created_at": "2016-04-06T12:57:25.036-04:00",
-        "updated_at": "2016-04-06T12:57:25.036-04:00"
-     }
+  "tokens": {
+    "id": 93,
+    "link": "http://api.getbric.com/v1/tokens/93",
+    "secret": "9f0ff8930a5344b30220927d1f53b368c55578ce",
+    "user": {
+      "email": "test@test.com"
+    },
+    "created_at": "2016-04-14T17:47:09.522-04:00",
+    "updated_at": "2016-04-14T17:47:09.522-04:00"
+  }
 }
 ```
 
@@ -28,30 +26,27 @@ After creating a token, you will then need to encode your token secret in the sa
 - Route: /tokens
 - Method: GET
 - Expected Response:
-
- 
 ```
 {
   "tokens": [
     {
-      "id": 91,
-      "link": "http://api.getbric.com/v1/tokens/91",
-      "secret": "07e41024485fa7e832a1bf818f86e02871216f37",
+      "id": 93,
+      "link": "http://api.getbric.com/v1/tokens/93",
+      "secret": "9f0ff8930a5344b30220927d1f53b368c55578ce",
       "user": {
         "email": "test@test.com"
       },
-      "created_at": "2016-04-06T14:54:01.813-04:00",
-      "updated_at": "2016-04-06T14:54:01.813-04:00"
+      "created_at": "2016-04-14T17:47:09.522-04:00",
+      "updated_at": "2016-04-14T17:47:09.522-04:00"
     }
   ]
 }
 ```
+
 ## Token Destroy
 - Route: /tokens/id
 - Method: DELETE
 - Expected Response:
-
- 
 ```
 {
   "tokens": {
