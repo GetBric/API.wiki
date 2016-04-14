@@ -2,7 +2,6 @@
 - Route: /people
 - Method: GET
 - Expected Response:
-
 ```
 {
   "people": [
@@ -66,7 +65,6 @@
 }
 ```
 
-
 ## Person Create
 - Route: /people
 - Method: POST
@@ -108,7 +106,6 @@
 - Route: /people/id
 - Method: GET
 - Expected Response:
-
 ```
 {
   "people": {
@@ -160,7 +157,6 @@
     * billable_hours (per week)
     * cost (per hour, what you pay this person)
 - Expected Response:
-
 ```
 {
   "people": {
@@ -191,7 +187,6 @@
 - Route: /people/id
 - Method: DELETE
 - Expected Response:
-
 ```
 {
   "people": {
