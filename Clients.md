@@ -102,7 +102,6 @@
     * state
     * zip
     * country
-
 - Expected Response:
 ```
 {
@@ -129,6 +128,37 @@
 - Expected Response:
 
 ```
+{
+  "clients": {
+    "id": 1070822778,
+    "link": "http://api.getbric.com/v1/clients/1070822778",
+    "name": "Yahoo",
+    "address": "44 Main Street",
+    "city": "Seattle",
+    "state": "WA",
+    "zip": "55555",
+    "country": "USA",
+    "phone": "444-333-2222",
+    "projects": [
+      {
+        "id": 1052037185,
+        "link": "http://api.getbric.com/v1/projects/1052037185",
+        "name": "Homepage Redesign",
+        "code": "D-987",
+        "description": "New mobile homepage",
+        "color": "#E0E3AA",
+        "project_type": {
+          "id": 44,
+          "link": "http://api.getbric.com/v1/project_types/44",
+          "name": "Development",
+          "billable": true
+        }
+      }
+    ],
+    "created_at": "2016-01-20T13:13:31.603-05:00",
+    "updated_at": "2016-04-14T17:25:14.004-04:00"
+  }
+}
 ```
 
 ## Client Update
