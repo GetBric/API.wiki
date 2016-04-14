@@ -1,9 +1,7 @@
 ## Company Show
 - Route: /companies/company-name
 - Method: GET
-- Expected Response:
-
- 
+- Expected Response: 
 ```
 {
   "companies": {
@@ -211,8 +209,6 @@
     * work_days (Allowed parameters: any of the days of the week, separated by a comma i.e. Monday,Tuesday,Wednesday,Thursday,Friday)
     * week_start_day (Allowed parameters: any one of the days of the week i.e. Monday)
 - Expected Response:
-
- 
 ```
 {
   "companies": {
