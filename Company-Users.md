@@ -2,7 +2,6 @@
 - Route: /company_users
 - Method: GET
 - Expected Response:
-
 ```
 {
   "company_users": [
@@ -51,8 +50,6 @@
   ]
 }
 ```
-
-
 ## Company User Create
 - Route: /company_users/
 - Method: POST
@@ -68,7 +65,6 @@
 ```
 
 Otherwise, you will see:
-
 ```
 {
   "company_users": {
@@ -89,7 +85,6 @@ Otherwise, you will see:
 - Route: /company_users/id
 - Method: GET
 - Expected Response:
-
 ```
 {
   "company_users": {
@@ -113,7 +108,6 @@ Otherwise, you will see:
     * role (Allowed parameters: Choose one of owner, admin, project_manager, reports, or employee.) 
     * view_revenue (Allowed parameters: Choose either true or false.  This should only be entered for users with a role of project_manager or reports.  Owners and Admins can always view revenue.  Employees never can.)
 - Expected Response:
-
 ```
 {
   "company_users": {
@@ -134,7 +128,6 @@ Otherwise, you will see:
 - Route: /company_users/id
 - Method: DELETE
 - Expected Response:
-
 ```
 {
   "company_users": {
