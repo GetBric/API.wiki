@@ -177,7 +177,7 @@
           "email": "reports@test.com"
         },
         "role": "reports",
-        "permissions": {}
+        "permissions": {"view_revenue"=>false}
       },
       {
         "id": 983044863,
@@ -186,7 +186,7 @@
           "email": "test@test.com"
         },
         "role": "employee",
-        "permissions": {}
+        "permissions": {"view_revenue"=>true}
       }
     ],
     "created_at": "2015-11-19T01:26:01.000-05:00",
