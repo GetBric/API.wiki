@@ -38,6 +38,16 @@ After creating a token, you will then need to encode your token secret in the sa
       },
       "created_at": "2016-04-14T17:47:09.522-04:00",
       "updated_at": "2016-04-14T17:47:09.522-04:00"
+    },
+    {
+      "id": 94,
+      "link": "http://api.getbric.com/v1/tokens/94",
+      "secret": "ee22a962b68e6683ab44dc6126990df318497f1e",
+      "user": {
+        "email": "onboard@test.com"
+      },
+      "created_at": "2016-04-14T17:50:50.545-04:00",
+      "updated_at": "2016-04-14T17:50:50.545-04:00"
     }
   ]
 }
