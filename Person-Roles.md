@@ -125,7 +125,7 @@
 ```
 
 ## Person Role Update
-- Route: /person_role/id
+- Route: /person_roles/id
 - Method: PATCH
 - Allowed Fields:
     * name
@@ -151,7 +151,7 @@
 ```
 
 ## Person Role Destroy
-- Route: /person_role/id
+- Route: /person_roles/id
 - Method: DELETE
 - Expected Response:
 
