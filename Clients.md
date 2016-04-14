@@ -126,7 +126,6 @@
 - Route: /clients/id
 - Method: GET
 - Expected Response:
-
 ```
 {
   "clients": {
