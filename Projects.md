@@ -179,14 +179,12 @@
 ## Project Update
 - Route: /projects/id
 - Method: PATCH
-- Allowed Fields:
+- Allowed Fields: 
     * name
-    * phone
-    * address
-    * city
-    * state
-    * zip
-    * country
+    * client_id
+    * code
+    * description
+    * project_type_id
 - Expected Response:
 ```
 {
