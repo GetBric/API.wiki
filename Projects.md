@@ -64,14 +64,6 @@
           "person_role_id": 1018350795,
           "minutes": 4,
           "day": "2016-03-23"
-        },
-        {
-          "id": 210,
-          "link": "http://api.getbric.com/v1/project_times/210",
-          "person_id": 1062390216,
-          "person_role_id": 1018350795,
-          "minutes": 56,
-          "day": "2016-03-22"
         }
       ],
       "created_at": "2016-03-08T16:24:57.868-05:00",
