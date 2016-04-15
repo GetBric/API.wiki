@@ -6,5 +6,5 @@
 * [[Clients]]
 * [[Projects]]
 * [[Project Types]]
-* [[Time Blocks]]
+* [[Time Blocks (Holidays & PTO)]]
 * [[Project Times]]
