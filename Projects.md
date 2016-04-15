@@ -217,14 +217,6 @@
         "day": "2016-03-23"
       },
       {
-        "id": 200,
-        "link": "http://api.getbric.com/v1/project_times/200",
-        "person_id": 1062390216,
-        "person_role_id": 1018350795,
-        "minutes": 45,
-        "day": "2016-03-11"
-      },
-      {
         "id": 201,
         "link": "http://api.getbric.com/v1/project_times/201",
         "person_id": 1062390216,
@@ -280,14 +272,6 @@
         "person_role_id": 1018350795,
         "minutes": 4,
         "day": "2016-03-23"
-      },
-      {
-        "id": 200,
-        "link": "http://api.getbric.com/v1/project_times/200",
-        "person_id": 1062390216,
-        "person_role_id": 1018350795,
-        "minutes": 45,
-        "day": "2016-03-11"
       },
       {
         "id": 201,
