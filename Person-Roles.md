@@ -1,12 +1,12 @@
-Roles are the job titles that People do.  Examples would be Developer, Project Manager, or Designer.
+Person Roles are the job titles that People do.  Examples would be Developer, Project Manager, or Designer.
 
-## Role Index
-- Route: /roles
+## Person Role Index
+- Route: /person_roles
 - Method: GET
 - Expected Response:
 ```
 {
-  "roles": [
+  "person_roles": [
     {
       "id": 374648174,
       "link": "http://api.getbric.com/v1/person_roles/374648174",
@@ -55,8 +55,8 @@ Roles are the job titles that People do.  Examples would be Developer, Project M
 }
 ```
 
-## Role Create
-- Route: /roles
+## Person Role Create
+- Route: /person_roles
 - Method: POST
 - Required Fields:
     * name
@@ -67,7 +67,7 @@ Roles are the job titles that People do.  Examples would be Developer, Project M
 - Expected Response:
 ```
 {
-  "roles": {
+  "person_roles": {
     "id": 1018350822,
     "link": "http://api.getbric.com/v1/person_roles/1018350822",
     "name": "Jr. Developer",
@@ -81,13 +81,13 @@ Roles are the job titles that People do.  Examples would be Developer, Project M
 }
 ```
 
-## Role Show
-- Route: /roles/id
+## Person Role Show
+- Route: /person_roles/id
 - Method: GET
 - Expected Response:
 ```
 {
-  "roles": {
+  "person_roles": {
     "id": 374648174,
     "link": "http://api.getbric.com/v1/person_roles/374648174",
     "name": "Engagement Manager",
@@ -123,8 +123,8 @@ Roles are the job titles that People do.  Examples would be Developer, Project M
 }
 ```
 
-## Role Update
-- Route: /roles/id
+## Person Role Update
+- Route: /person_roles/id
 - Method: PATCH
 - Allowed Fields:
     * name
@@ -134,7 +134,7 @@ Roles are the job titles that People do.  Examples would be Developer, Project M
 - Expected Response:
 ```
 {
-  "roles": {
+  "person_roles": {
     "id": 1018350822,
     "link": "http://api.getbric.com/v1/person_roles/1018350822",
     "name": "Jr. Developer",
@@ -148,13 +148,13 @@ Roles are the job titles that People do.  Examples would be Developer, Project M
 }
 ```
 
-## Role Destroy
-- Route: /roles/id
+## Person Role Destroy
+- Route: /person_roles/id
 - Method: DELETE
 - Expected Response:
 ```
 {
-  "roles": {
+  "person_roles": {
     "id": 374648174,
     "link": "http://api.getbric.com/v1/person_roles/374648174",
     "name": "Engagement Manager",
