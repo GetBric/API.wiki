@@ -72,7 +72,7 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 - Route: /project_times
 - Method: POST
 - Required Fields:
-    * day (format: 2016/04/23)
+    * day (format: 2016-04-23)
     * person_id
     * person_role_id
     * project_id
@@ -148,7 +148,7 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 - Route: /project_times/id
 - Method: PATCH
 - Allowed Fields:
-    * day (format: 2016/04/23)
+    * day (format: 2016-04-23)
     * person_id
     * person_role_id
     * project_id
