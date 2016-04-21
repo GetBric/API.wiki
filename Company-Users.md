@@ -1,3 +1,5 @@
+Company Users are the users who you will grant access to Bric.
+
 ## Company Users Index
 - Route: /company_users
 - Method: GET
