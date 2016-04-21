@@ -1,5 +1,3 @@
-Clients are the businesses or groups that you are doing work for.
-
 ## Clients Index
 - Route: /clients
 - Method: GET
