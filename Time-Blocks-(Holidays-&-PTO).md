@@ -1,3 +1,5 @@
+Time Blocks can be either company-wide holidays or individual time off for People.
+
 ## Time Blocks Index
 - Route: /time_blocks
 - Method: GET
