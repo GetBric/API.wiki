@@ -2,7 +2,7 @@
 * [[Companies]]
 * [[Company Users]]
 * [[People]]
-* [[Person Roles]]
+* [[Roles]]
 * [[Clients]]
 * [[Projects]]
 * [[Project Types]]
