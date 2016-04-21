@@ -1,3 +1,5 @@
+People are your workers, who you will assign to projects.  This could be an employee or a contractor.
+
 ## People Index
 - Route: /people
 - Method: GET
