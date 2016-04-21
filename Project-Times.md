@@ -3,24 +3,110 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 ## Project Time Index
 - Route: /project_times
 - Method: GET
+- Allowed Fields: 
+    * person_id (limit project_times shown by person)
+    * project_id (limit project_times shown by project)
+    * person_role_id (limit project_times shown by person_role)
+    * day (limit project_times shown by day, format 2016-04-23)
 - Expected Response:
 ```
-
+{
+  "project_times": [
+    {
+      "id": 2,
+      "link": "http://api.getbric.com/v1/project_times/2",
+      "person": {
+        "id": 1062390216,
+        "link": "http://api.getbric.com/v1/people/1062390216",
+        "first_name": "Glenn",
+        "last_name": "Quagmire",
+        "email": "glenn@test.com"
+      },
+      "project": {
+        "id": 1052037175,
+        "link": "http://api.getbric.com/v1/projects/1052037168",
+        "name": "Homepage Redesign"
+      },
+      "person_role": {
+        "id": 374648174,
+        "link": "http://api.getbric.com/v1/person_roles/638205575",
+        "name": "Engagement Manager"
+      },
+      "minutes": 139,
+      "minutes_qtr_round": 135,
+      "day": "2015-11-21",
+      "created_at": "2015-11-23T18:08:07.356-05:00",
+      "updated_at": "2016-03-25T17:38:41.224-04:00"
+    },
+    {
+      "id": 8,
+      "link": "http://api.getbric.com/v1/project_times/8",
+      "person": {
+        "id": 1062390216,
+        "link": "http://api.getbric.com/v1/people/1062390216",
+        "first_name": "Glenn",
+        "last_name": "Quagmire",
+        "email": "glenn@test.com"
+      },
+      "project": {
+        "id": 1052037175,
+        "link": "http://api.getbric.com/v1/projects/1052037168",
+        "name": "Homepage Redesign"
+      },
+      "person_role": {
+        "id": 374648174,
+        "link": "http://api.getbric.com/v1/person_roles/1018350795",
+        "name": "Engagement Manager"
+      },
+      "minutes": 91,
+      "minutes_qtr_round": 90,
+      "day": "2015-11-22",
+      "created_at": "2015-11-24T17:40:15.751-05:00",
+      "updated_at": "2016-03-25T17:38:41.297-04:00"
+    }
+  ]
+}
 ```
 
 ## Project Time Create
 - Route: /project_times
 - Method: POST
 - Required Fields:
-    * start_date (format: 2016/04/23)
-    * event_name
-- Allowed Fields: 
-    * end_date  (defaults to same day as start_date, format: 2016/04/23)
-    * person_id (if blank, you will create a company wide holiday.)
-    * hours (if blank, you will create a time block for the entire day.  Otherwise, enter a comma separated list for each day i.e. if you are taking two days of vacation with 4 hours the first day and 8 hours the next day, enter 4,8)
+    * day (format: 2016/04/23)
+    * person_id
+    * person_role_id
+    * project_id
+    * minutes
 - Expected Response:
 ```
-
+{
+  "project_times": {
+    "id": 222,
+    "link": "http://api.getbric.com/v1/project_times/222",
+    "person": {
+      "id": 1062390216,
+      "link": "http://api.getbric.com/v1/people/1062390216",
+      "first_name": "Glenn",
+      "last_name": "Quagmire",
+      "email": "glenn@test.com"
+    },
+    "project": {
+      "id": 1052037175,
+      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "name": "Homepage Redesign"
+    },
+    "person_role": {
+      "id": 374648174,
+      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "name": "Engagement Manager"
+    },
+    "minutes": 33,
+    "minutes_qtr_round": 30,
+    "day": "2016-04-21",
+    "created_at": "2016-04-21T12:08:14.807-04:00",
+    "updated_at": "2016-04-21T12:08:14.807-04:00"
+  }
+}
 ```
 
 ## Project Time Show
@@ -28,21 +114,75 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 - Method: GET
 - Expected Response:
 ```
-
+{
+  "project_times": {
+    "id": 222,
+    "link": "http://api.getbric.com/v1/project_times/222",
+    "person": {
+      "id": 1062390216,
+      "link": "http://api.getbric.com/v1/people/1062390216",
+      "first_name": "Glenn",
+      "last_name": "Quagmire",
+      "email": "glenn@test.com"
+    },
+    "project": {
+      "id": 1052037175,
+      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "name": "Homepage Redesign"
+    },
+    "person_role": {
+      "id": 374648174,
+      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "name": "Engagement Manager"
+    },
+    "minutes": 33,
+    "minutes_qtr_round": 30,
+    "day": "2016-04-21",
+    "created_at": "2016-04-21T12:08:14.807-04:00",
+    "updated_at": "2016-04-21T12:08:14.807-04:00"
+  }
+}
 ```
 
 ## Project Time Update
 - Route: /project_times/id
 - Method: PATCH
 - Allowed Fields:
-    * start_date (format: 2016/04/23)
-    * event_name
-    * end_date  (defaults to same day as start_date, format: 2016/04/23)
-    * person_id (if blank, you will create a company wide holiday.)
-    * hours (if blank, you will create a time block for the entire day.  Otherwise, enter a comma separated list for each day i.e. if you are taking two days of vacation with 4 hours the first day and 8 hours the next day, enter 4,8)
+    * day (format: 2016/04/23)
+    * person_id
+    * person_role_id
+    * project_id
+    * minutes
 - Expected Response:
 ```
-
+{
+  "project_times": {
+    "id": 222,
+    "link": "http://api.getbric.com/v1/project_times/222",
+    "person": {
+      "id": 1062390216,
+      "link": "http://api.getbric.com/v1/people/1062390216",
+      "first_name": "Glenn",
+      "last_name": "Quagmire",
+      "email": "glenn@test.com"
+    },
+    "project": {
+      "id": 1052037175,
+      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "name": "Homepage Redesign"
+    },
+    "person_role": {
+      "id": 374648174,
+      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "name": "Engagement Manager"
+    },
+    "minutes": 49,
+    "minutes_qtr_round": 45,
+    "day": "2016-04-21",
+    "created_at": "2016-04-21T12:08:14.807-04:00",
+    "updated_at": "2016-04-21T12:08:14.807-04:00"
+  }
+}
 ```
 
 ## Project Time Destroy
@@ -50,5 +190,32 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 - Method: DELETE
 - Expected Response:
 ```
-
+{
+  "project_times": {
+    "id": 222,
+    "link": "http://api.getbric.com/v1/project_times/222",
+    "person": {
+      "id": 1062390216,
+      "link": "http://api.getbric.com/v1/people/1062390216",
+      "first_name": "Glenn",
+      "last_name": "Quagmire",
+      "email": "glenn@test.com"
+    },
+    "project": {
+      "id": 1052037175,
+      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "name": "Homepage Redesign"
+    },
+    "person_role": {
+      "id": 374648174,
+      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "name": "Engagement Manager"
+    },
+    "minutes": 33,
+    "minutes_qtr_round": 30,
+    "day": "2016-04-21",
+    "created_at": "2016-04-21T12:08:14.807-04:00",
+    "updated_at": "2016-04-21T12:08:14.807-04:00"
+  }
+}
 ```
