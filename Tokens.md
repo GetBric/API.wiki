@@ -1,3 +1,5 @@
+Tokens are how you authenticate through the API.
+
 ## Creating a Token
 - Route: /tokens
 - Method: POST
