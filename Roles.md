@@ -1,10 +1,10 @@
-## Person Role Index
-- Route: /person_roles
+## Role Index
+- Route: /roles
 - Method: GET
 - Expected Response:
 ```
 {
-  "person_roles": [
+  "roles": [
     {
       "id": 374648174,
       "link": "http://api.getbric.com/v1/person_roles/374648174",
@@ -53,8 +53,8 @@
 }
 ```
 
-## Person Role Create
-- Route: /person_roles
+## Role Create
+- Route: /roles
 - Method: POST
 - Required Fields:
     * name
@@ -65,7 +65,7 @@
 - Expected Response:
 ```
 {
-  "person_roles": {
+  "roles": {
     "id": 1018350822,
     "link": "http://api.getbric.com/v1/person_roles/1018350822",
     "name": "Jr. Developer",
@@ -79,13 +79,13 @@
 }
 ```
 
-## Person Role Show
-- Route: /person_roles/id
+## Role Show
+- Route: /roles/id
 - Method: GET
 - Expected Response:
 ```
 {
-  "person_roles": {
+  "roles": {
     "id": 374648174,
     "link": "http://api.getbric.com/v1/person_roles/374648174",
     "name": "Engagement Manager",
@@ -121,8 +121,8 @@
 }
 ```
 
-## Person Role Update
-- Route: /person_roles/id
+## Role Update
+- Route: /roles/id
 - Method: PATCH
 - Allowed Fields:
     * name
@@ -132,7 +132,7 @@
 - Expected Response:
 ```
 {
-  "person_roles": {
+  "roles": {
     "id": 1018350822,
     "link": "http://api.getbric.com/v1/person_roles/1018350822",
     "name": "Jr. Developer",
@@ -146,13 +146,13 @@
 }
 ```
 
-## Person Role Destroy
-- Route: /person_roles/id
+## Role Destroy
+- Route: /roles/id
 - Method: DELETE
 - Expected Response:
 ```
 {
-  "person_roles": {
+  "roles": {
     "id": 374648174,
     "link": "http://api.getbric.com/v1/person_roles/374648174",
     "name": "Engagement Manager",
