@@ -1,0 +1,1 @@
+Clocked Times are for running timers.  When you are finished recording time for the day, you will assign the Clocked Time which will convert it to a Project Time that will actually record on your timesheet.  You can start and stop a Clocked Time multiple times throughout the day and it will aggregate all of the time when you assign it.
