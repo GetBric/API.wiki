@@ -1,3 +1,5 @@
+Roles are the job titles that People do.  Examples would be Developer, Project Manager, or Designer.
+
 ## Role Index
 - Route: /roles
 - Method: GET
