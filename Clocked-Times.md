@@ -10,7 +10,78 @@ Clocked Times are for running timers.  You can start and stop a Clocked Time mul
     * person_role_id (limit project_times shown by person_role)
 - Expected Response:
 ```
-
+{
+  "clocked_times": [
+    {
+      "id": 614,
+      "link": "http://api.getbric.com/v1/project_times/614",
+      "person": {
+        "id": 1062390220,
+        "link": "http://api.getbric.com/v1/people/1062390220",
+        "first_name": "Sean",
+        "last_name": "Connery",
+        "email": "sean@test.com"
+      },
+      "project": {
+        "id": 1052037200,
+        "link": "http://api.getbric.com/v1/projects/1052037200",
+        "name": "Homepage Redesign"
+      },
+      "person_role": {
+        "id": 1018350804,
+        "link": "http://api.getbric.com/v1/person_roles/1018350804",
+        "name": "Designer"
+      },
+      "day": "2016-04-23",
+      "minutes": 1,
+      "running?": true,
+      "stopwatch_times": [
+        {
+          "start_time": "2016-04-22T12:09:56.176-04:00",
+          "end_time": null,
+          "minutes": 1,
+          "running?": true
+        }
+      ],
+      "created_at": "2016-04-22T12:09:56.134-04:00",
+      "updated_at": "2016-04-22T12:09:56.134-04:00"
+    },
+    {
+      "id": 615,
+      "link": "http://api.getbric.com/v1/project_times/615",
+      "person": {
+        "id": 1062390218,
+        "link": "http://api.getbric.com/v1/people/1062390218",
+        "first_name": "Glenn",
+        "last_name": "Quagmire",
+        "email": "glenn@test.com"
+      },
+      "project": {
+        "id": 1052037200,
+        "link": "http://api.getbric.com/v1/projects/1052037200",
+        "name": "Website Redesign"
+      },
+      "person_role": {
+        "id": 1018350804,
+        "link": "http://api.getbric.com/v1/person_roles/1018350804",
+        "name": "Designer"
+      },
+      "day": "2016-04-23",
+      "minutes": 1,
+      "running?": true,
+      "stopwatch_times": [
+        {
+          "start_time": "2016-04-22T12:10:14.516-04:00",
+          "end_time": null,
+          "minutes": 1,
+          "running?": true
+        }
+      ],
+      "created_at": "2016-04-22T12:10:14.467-04:00",
+      "updated_at": "2016-04-22T12:10:14.467-04:00"
+    }
+  ]
+}
 ```
 
 ## Clocked Time Create
