@@ -14,22 +14,22 @@ Clocked Times are for running timers.  You can start and stop a Clocked Time mul
   "clocked_times": [
     {
       "id": 614,
-      "link": "http://api.getbric.com/v1/project_times/614",
+      "link": "https://api.getbric.com/v1/project_times/614",
       "person": {
         "id": 1062390220,
-        "link": "http://api.getbric.com/v1/people/1062390220",
+        "link": "https://api.getbric.com/v1/people/1062390220",
         "first_name": "Sean",
         "last_name": "Connery",
         "email": "sean@test.com"
       },
       "project": {
         "id": 1052037200,
-        "link": "http://api.getbric.com/v1/projects/1052037200",
+        "link": "https://api.getbric.com/v1/projects/1052037200",
         "name": "Homepage Redesign"
       },
       "person_role": {
         "id": 1018350804,
-        "link": "http://api.getbric.com/v1/person_roles/1018350804",
+        "link": "https://api.getbric.com/v1/person_roles/1018350804",
         "name": "Designer"
       },
       "day": "2016-04-23",
@@ -48,22 +48,22 @@ Clocked Times are for running timers.  You can start and stop a Clocked Time mul
     },
     {
       "id": 615,
-      "link": "http://api.getbric.com/v1/project_times/615",
+      "link": "https://api.getbric.com/v1/project_times/615",
       "person": {
         "id": 1062390218,
-        "link": "http://api.getbric.com/v1/people/1062390218",
+        "link": "https://api.getbric.com/v1/people/1062390218",
         "first_name": "Glenn",
         "last_name": "Quagmire",
         "email": "glenn@test.com"
       },
       "project": {
         "id": 1052037200,
-        "link": "http://api.getbric.com/v1/projects/1052037200",
+        "link": "https://api.getbric.com/v1/projects/1052037200",
         "name": "Website Redesign"
       },
       "person_role": {
         "id": 1018350804,
-        "link": "http://api.getbric.com/v1/person_roles/1018350804",
+        "link": "https://api.getbric.com/v1/person_roles/1018350804",
         "name": "Designer"
       },
       "day": "2016-04-23",
@@ -99,22 +99,22 @@ Clocked Times are for running timers.  You can start and stop a Clocked Time mul
 {
   "clocked_times": {
     "id": 613,
-    "link": "http://api.getbric.com/v1/clocked_times/613",
+    "link": "https://api.getbric.com/v1/clocked_times/613",
     "person": {
       "id": 1062390218,
-      "link": "http://api.getbric.com/v1/people/1062390218",
+      "link": "https://api.getbric.com/v1/people/1062390218",
       "first_name": "Glenn",
       "last_name": "Quagmire",
       "email": "glenn@test.com"
     },
     "project": {
       "id": 1052037200,
-      "link": "http://api.getbric.com/v1/projects/1052037200",
+      "link": "https://api.getbric.com/v1/projects/1052037200",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 1018350804,
-      "link": "http://api.getbric.com/v1/person_roles/1018350804",
+      "link": "https://api.getbric.com/v1/person_roles/1018350804",
       "name": "Project Manager"
     },
     "day": "2016-04-22",
@@ -142,22 +142,22 @@ Clocked Times are for running timers.  You can start and stop a Clocked Time mul
 {
   "clocked_times": {
     "id": 613,
-    "link": "http://api.getbric.com/v1/clocked_times/613",
+    "link": "https://api.getbric.com/v1/clocked_times/613",
     "person": {
       "id": 1062390218,
-      "link": "http://api.getbric.com/v1/people/1062390218",
+      "link": "https://api.getbric.com/v1/people/1062390218",
       "first_name": "Glenn",
       "last_name": "Quagmire",
       "email": "glenn@test.com"
     },
     "project": {
       "id": 1052037200,
-      "link": "http://api.getbric.com/v1/projects/1052037200",
+      "link": "https://api.getbric.com/v1/projects/1052037200",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 1018350804,
-      "link": "http://api.getbric.com/v1/person_roles/1018350804",
+      "link": "https://api.getbric.com/v1/person_roles/1018350804",
       "name": "Project Manager"
     },
     "day": "2016-04-22",
@@ -193,22 +193,22 @@ Clocked Times are for running timers.  You can start and stop a Clocked Time mul
 {
   "clocked_times": {
     "id": 613,
-    "link": "http://api.getbric.com/v1/clocked_times/613",
+    "link": "https://api.getbric.com/v1/clocked_times/613",
     "person": {
       "id": 1062390218,
-      "link": "http://api.getbric.com/v1/people/1062390218",
+      "link": "https://api.getbric.com/v1/people/1062390218",
       "first_name": "Glen",
       "last_name": "Quagmire",
       "email": "glenn@test.com"
     },
     "project": {
       "id": 1052037200,
-      "link": "http://api.getbric.com/v1/projects/1052037200",
+      "link": "https://api.getbric.com/v1/projects/1052037200",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 1018350804,
-      "link": "http://api.getbric.com/v1/person_roles/1018350804",
+      "link": "https://api.getbric.com/v1/person_roles/1018350804",
       "name": "Project Manager"
     },
     "day": "2016-04-22",
@@ -242,22 +242,22 @@ Clocked Times are for running timers.  You can start and stop a Clocked Time mul
 {
   "clocked_times": {
     "id": 613,
-    "link": "http://api.getbric.com/v1/clocked_times/613",
+    "link": "https://api.getbric.com/v1/clocked_times/613",
     "person": {
       "id": 1062390218,
-      "link": "http://api.getbric.com/v1/people/1062390218",
+      "link": "https://api.getbric.com/v1/people/1062390218",
       "first_name": "Glenn",
       "last_name": "Quagmire",
       "email": "glenn@test.com"
     },
     "project": {
       "id": 1052037200,
-      "link": "http://api.getbric.com/v1/projects/1052037200",
+      "link": "https://api.getbric.com/v1/projects/1052037200",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 1018350804,
-      "link": "http://api.getbric.com/v1/person_roles/1018350804",
+      "link": "https://api.getbric.com/v1/person_roles/1018350804",
       "name": "Project Manager"
     },
     "day": "2016-04-22",
