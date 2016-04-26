@@ -9,7 +9,7 @@ People are your workers, who you will assign to projects.  This could be an empl
   "people": [
     {
       "id": 1062390218,
-      "link": "http://api.getbric.com/v1/people/1062390218",
+      "link": "https://api.getbric.com/v1/people/1062390218",
       "first_name": "Glenn",
       "last_name": "Quagmire",
       "email": "glenn@test.com",
@@ -21,7 +21,7 @@ People are your workers, who you will assign to projects.  This could be an empl
       "time_blocks": [
         {
           "id": 980191001,
-          "link": "http://api.getbric.com/v1/time_blocks/980191001",
+          "link": "https://api.getbric.com/v1/time_blocks/980191001",
           "start_date": "2016-03-24",
           "end_date": "2016-03-26"
         }
@@ -31,7 +31,7 @@ People are your workers, who you will assign to projects.  This could be an empl
     },
     {
       "id": 1062390216,
-      "link": "http://api.getbric.com/v1/people/1062390216",
+      "link": "https://api.getbric.com/v1/people/1062390216",
       "first_name": "Sean",
       "last_name": "Connery",
       "email": "test@test.com",
@@ -43,19 +43,19 @@ People are your workers, who you will assign to projects.  This could be an empl
     },
       "person_role": {
         "id": 374648174,
-        "link": "http://api.getbric.com/v1/person_roles/374648174",
+        "link": "https://api.getbric.com/v1/person_roles/374648174",
         "name": "Engagement Manager"
       },
       "time_blocks": [
         {
           "id": 980190968,
-          "link": "http://api.getbric.com/v1/time_blocks/980190968",
+          "link": "https://api.getbric.com/v1/time_blocks/980190968",
           "start_date": "2016-03-29",
           "end_date": "2016-03-29"
         },
         {
           "id": 980190969,
-          "link": "http://api.getbric.com/v1/time_blocks/980190969",
+          "link": "https://api.getbric.com/v1/time_blocks/980190969",
           "start_date": "2016-03-28",
           "end_date": "2016-03-28"
         }
@@ -84,7 +84,7 @@ People are your workers, who you will assign to projects.  This could be an empl
 {
   "people": {
     "id": 1062390230,
-    "link": "http://api.getbric.com/v1/people/1062390230",
+    "link": "https://api.getbric.com/v1/people/1062390230",
     "first_name": "Michael",
     "last_name": "Jordan",
     "email": "mj@test.com",
@@ -94,7 +94,7 @@ People are your workers, who you will assign to projects.  This could be an empl
     "previous_costs": null,
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/374648174",
+      "link": "https://api.getbric.com/v1/person_roles/374648174",
       "name": "Engagement Manager"
     },
     "time_blocks": [],
@@ -112,7 +112,7 @@ People are your workers, who you will assign to projects.  This could be an empl
 {
   "people": {
     "id": 1062390216,
-    "link": "http://api.getbric.com/v1/people/1062390216",
+    "link": "https://api.getbric.com/v1/people/1062390216",
     "first_name": "Sean",
     "last_name": "Connery",
     "email": "test@test.coM",
@@ -124,19 +124,19 @@ People are your workers, who you will assign to projects.  This could be an empl
     },
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/374648174",
+      "link": "https://api.getbric.com/v1/person_roles/374648174",
       "name": "Engagement Manager"
     },
     "time_blocks": [
       {
         "id": 980190968,
-        "link": "http://api.getbric.com/v1/time_blocks/980190968",
+        "link": "https://api.getbric.com/v1/time_blocks/980190968",
         "start_date": "2016-03-29",
         "end_date": "2016-03-29"
       },
       {
         "id": 980190969,
-        "link": "http://api.getbric.com/v1/time_blocks/980190969",
+        "link": "https://api.getbric.com/v1/time_blocks/980190969",
         "start_date": "2016-03-28",
         "end_date": "2016-03-28"
       }
@@ -163,7 +163,7 @@ People are your workers, who you will assign to projects.  This could be an empl
 {
   "people": {
     "id": 1062390230,
-    "link": "http://api.getbric.com/v1/people/1062390230",
+    "link": "https://api.getbric.com/v1/people/1062390230",
     "first_name": "Michael",
     "last_name": "Jordan",
     "email": "mj@test.com",
@@ -175,7 +175,7 @@ People are your workers, who you will assign to projects.  This could be an empl
     },
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/374648174",
+      "link": "https://api.getbric.com/v1/person_roles/374648174",
       "name": "Engagement Manager"
     },
     "time_blocks": [],
@@ -193,7 +193,7 @@ People are your workers, who you will assign to projects.  This could be an empl
 {
   "people": {
     "id": 1062390230,
-    "link": "http://api.getbric.com/v1/people/1062390230",
+    "link": "https://api.getbric.com/v1/people/1062390230",
     "first_name": "Michael",
     "last_name": "Jordan",
     "email": "mj@test.com",
@@ -205,7 +205,7 @@ People are your workers, who you will assign to projects.  This could be an empl
     },
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/374648174",
+      "link": "https://api.getbric.com/v1/person_roles/374648174",
       "name": "Engagement Manager"
     },
     "time_blocks": [],
