@@ -9,7 +9,7 @@ Tokens are how you authenticate through the API.
 {
   "tokens": {
     "id": 93,
-    "link": "http://api.getbric.com/v1/tokens/93",
+    "link": "https://api.getbric.com/v1/tokens/93",
     "secret": "9f0ff8930a5344b30220927d1f53b368c55578ce",
     "user": {
       "email": "test@test.com"
@@ -33,7 +33,7 @@ After creating a token, you will then need to encode your token secret in the sa
   "tokens": [
     {
       "id": 93,
-      "link": "http://api.getbric.com/v1/tokens/93",
+      "link": "https://api.getbric.com/v1/tokens/93",
       "secret": "9f0ff8930a5344b30220927d1f53b368c55578ce",
       "user": {
         "email": "test@test.com"
@@ -43,7 +43,7 @@ After creating a token, you will then need to encode your token secret in the sa
     },
     {
       "id": 94,
-      "link": "http://api.getbric.com/v1/tokens/94",
+      "link": "https://api.getbric.com/v1/tokens/94",
       "secret": "ee22a962b68e6683ab44dc6126990df318497f1e",
       "user": {
         "email": "onboard@test.com"
@@ -63,7 +63,7 @@ After creating a token, you will then need to encode your token secret in the sa
 {
   "tokens": {
     "id": 92,
-    "link": "http://api.getbric.com/v1/tokens/92",
+    "link": "https://api.getbric.com/v1/tokens/92",
     "secret": "8b6ddbef46676fa799d68bc9e2961f9b4912b57d",
     "user": {
       "email": "example@test.com"
