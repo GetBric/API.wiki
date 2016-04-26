@@ -1,4 +1,4 @@
-## Projects Index
+## Project Types Index
 - Route: /project_types
 - Method: GET
 - Expected Response:
@@ -65,7 +65,7 @@
 }
 ```
 
-## Project Create
+## Project Type Create
 - Route: /project_types
 - Method: POST
 - Required Fields:
@@ -87,7 +87,7 @@
 }
 ```
 
-## Project Show
+## Project Type Show
 - Route: /project_types/id
 - Method: GET
 - Expected Response:
@@ -130,7 +130,7 @@
 }
 ```
 
-## Project Update
+## Project Type Update
 - Route: /project_types/id
 - Method: PATCH
 - Allowed Fields: 
@@ -176,7 +176,7 @@
 }
 ```
 
-## Project Destroy
+## Project Type Destroy
 - Route: /project_types/id
 - Method: DELETE
 - Expected Response:
