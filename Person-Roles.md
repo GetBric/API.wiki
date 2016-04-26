@@ -9,7 +9,7 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
   "person_roles": [
     {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/374648174",
+      "link": "https://api.getbric.com/v1/person_roles/374648174",
       "name": "Engagement Manager",
       "description": "Engagement Manager",
       "billing_rate": "40.0",
@@ -17,21 +17,21 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
       "people": [
         {
           "id": 1062390222,
-          "link": "http://api.getbric.com/v1/people/1062390222",
+          "link": "https://api.getbric.com/v1/people/1062390222",
           "first_name": "Guy",
           "last_name": "Fawkes",
           "email": "guy@test.com"
         },
         {
           "id": 1062390230,
-          "link": "http://api.getbric.com/v1/people/1062390230",
+          "link": "https://api.getbric.com/v1/people/1062390230",
           "first_name": "Michael",
           "last_name": "Jordan",
           "email": "mj@test.com"
         },
         {
           "id": 1062390216,
-          "link": "http://api.getbric.com/v1/people/1062390216",
+          "link": "https://api.getbric.com/v1/people/1062390216",
           "first_name": "Sean",
           "last_name": "Connery",
           "email": "test@test.com"
@@ -42,7 +42,7 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
     },
     {
       "id": 51848956,
-      "link": "http://api.getbric.com/v1/person_roles/51848956",
+      "link": "https://api.getbric.com/v1/person_roles/51848956",
       "name": "JSE",
       "description": "JavaScript Engineer",
       "billing_rate": "65.0",
@@ -69,7 +69,7 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
 {
   "person_roles": {
     "id": 1018350822,
-    "link": "http://api.getbric.com/v1/person_roles/1018350822",
+    "link": "https://api.getbric.com/v1/person_roles/1018350822",
     "name": "Jr. Developer",
     "description": "Riding the Rails",
     "billing_rate": "55.0",
@@ -89,7 +89,7 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
 {
   "person_roles": {
     "id": 374648174,
-    "link": "http://api.getbric.com/v1/person_roles/374648174",
+    "link": "https://api.getbric.com/v1/person_roles/374648174",
     "name": "Engagement Manager",
     "description": "Engagement Manager",
     "billing_rate": "40.0",
@@ -97,21 +97,21 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
     "people": [
       {
         "id": 1062390222,
-        "link": "http://api.getbric.com/v1/people/1062390222",
+        "link": "https://api.getbric.com/v1/people/1062390222",
         "first_name": "Guy",
         "last_name": "Fawkes",
         "email": "guy@test.com"
       },
       {
         "id": 1062390230,
-        "link": "http://api.getbric.com/v1/people/1062390230",
+        "link": "https://api.getbric.com/v1/people/1062390230",
         "first_name": "Michael",
         "last_name": "Jordan",
         "email": "mj@test.com"
       },
       {
         "id": 1062390216,
-        "link": "http://api.getbric.com/v1/people/1062390216",
+        "link": "https://api.getbric.com/v1/people/1062390216",
         "first_name": "Sean",
         "last_name": "Connery",
         "email": "test@test.com"
@@ -136,7 +136,7 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
 {
   "person_roles": {
     "id": 1018350822,
-    "link": "http://api.getbric.com/v1/person_roles/1018350822",
+    "link": "https://api.getbric.com/v1/person_roles/1018350822",
     "name": "Jr. Developer",
     "description": "Riding the Rails",
     "billing_rate": "55.0",
@@ -156,7 +156,7 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
 {
   "person_roles": {
     "id": 374648174,
-    "link": "http://api.getbric.com/v1/person_roles/374648174",
+    "link": "https://api.getbric.com/v1/person_roles/374648174",
     "name": "Engagement Manager",
     "description": "Engagement Manager",
     "billing_rate": "40.0",
@@ -164,21 +164,21 @@ Person Roles are the job titles that People do.  Examples would be Developer, Pr
     "people": [
       {
         "id": 1062390222,
-        "link": "http://api.getbric.com/v1/people/1062390222",
+        "link": "https://api.getbric.com/v1/people/1062390222",
         "first_name": "Guy",
         "last_name": "Fawkes",
         "email": "guy@test.com"
       },
       {
         "id": 1062390230,
-        "link": "http://api.getbric.com/v1/people/1062390230",
+        "link": "https://api.getbric.com/v1/people/1062390230",
         "first_name": "Michael",
         "last_name": "Jordan",
         "email": "mj@test.com"
       },
       {
         "id": 1062390216,
-        "link": "http://api.getbric.com/v1/people/1062390216",
+        "link": "https://api.getbric.com/v1/people/1062390216",
         "first_name": "Sean",
         "last_name": "Connery",
         "email": "test@test.coM"
