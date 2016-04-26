@@ -10,18 +10,18 @@
   "projects": [
     {
       "id": 1052037175,
-      "link": "http://api.getbric.com/v1/projects/1052037175",
+      "link": "https://api.getbric.com/v1/projects/1052037175",
       "name": "Homepage Redesign",
       "code": "D-987",
       "description": "Redesign mobile homepage",
       "client": {
         "id": 1070822779,
-        "link": "http://api.getbric.com/v1/clients/1070822779",
+        "link": "https://api.getbric.com/v1/clients/1070822779",
         "name": "Google"
       },
       "project_type": {
         "id": 36,
-        "link": "http://api.getbric.com/v1/project_types/36",
+        "link": "https://api.getbric.com/v1/project_types/36",
         "name": "Development",
         "billable": true
       },
@@ -40,18 +40,18 @@
     },
     {
       "id": 1052037188,
-      "link": "http://api.getbric.com/v1/projects/1052037188",
+      "link": "https://api.getbric.com/v1/projects/1052037188",
       "name": "Oracle Network",
       "code": "N-432",
       "description": "network troubleshooting",
       "client": {
         "id": 1070822794,
-        "link": "http://api.getbric.com/v1/clients/1070822794",
+        "link": "https://api.getbric.com/v1/clients/1070822794",
         "name": "Yahoo"
       },
       "project_type": {
         "id": 56,
-        "link": "http://api.getbric.com/v1/project_types/56",
+        "link": "https://api.getbric.com/v1/project_types/56",
         "name": "Network Administration",
         "billable": true
       },
@@ -59,7 +59,7 @@
       "project_times": [
         {
           "id": 209,
-          "link": "http://api.getbric.com/v1/project_times/209",
+          "link": "https://api.getbric.com/v1/project_times/209",
           "person_id": 1062390216,
           "person_role_id": 1018350795,
           "minutes": 4,
@@ -88,18 +88,18 @@
 {
   "projects": {
     "id": 1052037202,
-    "link": "http://api.getbric.com/v1/projects/1052037202",
+    "link": "https://api.getbric.com/v1/projects/1052037202",
     "name": "Fall Ad Campaign",
     "code": "D-432",
     "description": "2 TV spots, 1 Radio spot",
     "client": {
       "id": 1070822799,
-      "link": "http://api.getbric.com/v1/clients/1070822799",
+      "link": "https://api.getbric.com/v1/clients/1070822799",
       "name": "MLB.com"
     },
     "project_type": {
       "id": 50,
-      "link": "http://api.getbric.com/v1/project_types/50",
+      "link": "https://api.getbric.com/v1/project_types/50",
       "name": "Advertising",
       "billable": true
     },
@@ -119,18 +119,18 @@
 {
   "projects": {
     "id": 1052037185,
-    "link": "http://api.getbric.com/v1/projects/1052037185",
+    "link": "https://api.getbric.com/v1/projects/1052037185",
     "name": "Homepage Redesign",
     "code": "D-989",
     "description": "redesign mobile homepage",
     "client": {
       "id": 1070822778,
-      "link": "http://api.getbric.com/v1/clients/1070822778",
+      "link": "https://api.getbric.com/v1/clients/1070822778",
       "name": "Yahoo"
     },
     "project_type": {
       "id": 36,
-      "link": "http://api.getbric.com/v1/project_types/36",
+      "link": "https://api.getbric.com/v1/project_types/36",
       "name": "Development",
       "billable": true
     },
@@ -147,7 +147,7 @@
     "project_times": [
       {
         "id": 209,
-        "link": "http://api.getbric.com/v1/project_times/209",
+        "link": "https://api.getbric.com/v1/project_times/209",
         "person_id": 1062390216,
         "person_role_id": 1018350795,
         "minutes": 4,
@@ -155,7 +155,7 @@
       },
       {
         "id": 201,
-        "link": "http://api.getbric.com/v1/project_times/201",
+        "link": "https://api.getbric.com/v1/project_times/201",
         "person_id": 1062390216,
         "person_role_id": 1018350795,
         "minutes": 4,
@@ -182,18 +182,18 @@
 {
   "projects": {
     "id": 1052037185,
-    "link": "http://api.getbric.com/v1/projects/1052037185",
+    "link": "https://api.getbric.com/v1/projects/1052037185",
     "name": "Homepage Redesign",
     "code": "D-989",
     "description": "mobile homepage design",
     "client": {
       "id": 1070822778,
-      "link": "http://api.getbric.com/v1/clients/1070822778",
+      "link": "https://api.getbric.com/v1/clients/1070822778",
       "name": "Yahoo"
     },
      "project_type": {
       "id": 36,
-      "link": "http://api.getbric.com/v1/project_types/36",
+      "link": "https://api.getbric.com/v1/project_types/36",
       "name": "Development",
       "billable": true
     },
@@ -210,7 +210,7 @@
     "project_times": [
       {
         "id": 209,
-        "link": "http://api.getbric.com/v1/project_times/209",
+        "link": "https://api.getbric.com/v1/project_times/209",
         "person_id": 1062390216,
         "person_role_id": 1018350795,
         "minutes": 4,
@@ -218,7 +218,7 @@
       },
       {
         "id": 201,
-        "link": "http://api.getbric.com/v1/project_times/201",
+        "link": "https://api.getbric.com/v1/project_times/201",
         "person_id": 1062390216,
         "person_role_id": 1018350795,
         "minutes": 4,
@@ -239,18 +239,18 @@
 {
   "projects": {
     "id": 1052037185,
-    "link": "http://api.getbric.com/v1/projects/1052037185",
+    "link": "https://api.getbric.com/v1/projects/1052037185",
     "name": "Homepage Redesign",
     "code": "D-989",
     "description": "mobile homepage design",
     "client": {
       "id": 1070822778,
-      "link": "http://api.getbric.com/v1/clients/1070822778",
+      "link": "https://api.getbric.com/v1/clients/1070822778",
       "name": "Yahoo"
     },
      "project_type": {
       "id": 36,
-      "link": "http://api.getbric.com/v1/project_types/36",
+      "link": "https://api.getbric.com/v1/project_types/36",
       "name": "Development",
       "billable": true
     },
@@ -267,7 +267,7 @@
     "project_times": [
       {
         "id": 209,
-        "link": "http://api.getbric.com/v1/project_times/209",
+        "link": "https://api.getbric.com/v1/project_times/209",
         "person_id": 1062390216,
         "person_role_id": 1018350795,
         "minutes": 4,
@@ -275,7 +275,7 @@
       },
       {
         "id": 201,
-        "link": "http://api.getbric.com/v1/project_times/201",
+        "link": "https://api.getbric.com/v1/project_times/201",
         "person_id": 1062390216,
         "person_role_id": 1018350795,
         "minutes": 4,
