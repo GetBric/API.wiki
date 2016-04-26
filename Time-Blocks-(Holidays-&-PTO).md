@@ -9,10 +9,10 @@ Time Blocks can be either company-wide holidays or individual time off for Peopl
   "time_blocks": [
     {
       "id": 113629430,
-      "link": "http://api.getbric.com/v1/time_blocks/113629430",
+      "link": "https://api.getbric.com/v1/time_blocks/113629430",
       "person": {
         "id": 491142988,
-        "link": "http://api.getbric.com/v1/people/491142988",
+        "link": "https://api.getbric.com/v1/people/491142988",
         "first_name": "Heather",
         "last_name": "Evans",
         "email": "Heather@test.com"
@@ -41,7 +41,7 @@ Time Blocks can be either company-wide holidays or individual time off for Peopl
     },
     {
       "id": 980190985,
-      "link": "http://api.getbric.com/v1/time_blocks/980190985",
+      "link": "https://api.getbric.com/v1/time_blocks/980190985",
       "person": null,
       "data": {
         "event_name": "Company Trip to Tahiti",
@@ -84,10 +84,10 @@ Time Blocks can be either company-wide holidays or individual time off for Peopl
 {
   "time_blocks": {
     "id": 980191004,
-    "link": "http://api.getbric.com/v1/time_blocks/980191004",
+    "link": "https://api.getbric.com/v1/time_blocks/980191004",
     "person": {
       "id": 491142988,
-      "link": "http://api.getbric.com/v1/people/491142988",
+      "link": "https://api.getbric.com/v1/people/491142988",
       "first_name": "Heather",
       "last_name": "Evans",
       "email": "heather@test.com"
@@ -125,10 +125,10 @@ Time Blocks can be either company-wide holidays or individual time off for Peopl
 {
   "time_blocks": {
     "id": 980191004,
-    "link": "http://api.getbric.com/v1/time_blocks/980191004",
+    "link": "https://api.getbric.com/v1/time_blocks/980191004",
     "person": {
       "id": 491142988,
-      "link": "http://api.getbric.com/v1/people/491142988",
+      "link": "https://api.getbric.com/v1/people/491142988",
       "first_name": "Heather",
       "last_name": "Evans",
       "email": "admin+example1@yieldhq.com"
@@ -172,7 +172,7 @@ Time Blocks can be either company-wide holidays or individual time off for Peopl
 {
   "time_blocks": {
     "id": 980191006,
-    "link": "http://api.getbric.com/v1/time_blocks/980191006",
+    "link": "https://api.getbric.com/v1/time_blocks/980191006",
     "person": null,
     "data": {
       "event_name": "Golf Outings",
@@ -207,7 +207,7 @@ Time Blocks can be either company-wide holidays or individual time off for Peopl
 {
   "time_blocks": {
     "id": 980191006,
-    "link": "http://api.getbric.com/v1/time_blocks/980191006",
+    "link": "https://api.getbric.com/v1/time_blocks/980191006",
     "person": null,
     "data": {
       "event_name": "PTO",
