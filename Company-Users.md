@@ -9,7 +9,7 @@ Company Users are the users who you will grant access to Bric.
   "company_users": [
     {
       "id": 421690987,
-      "link": "http://api.getbric.com/v1/company_users/421690987",
+      "link": "https://api.getbric.com/v1/company_users/421690987",
       "user": {
         "email": "owner@test.com"
       },
@@ -19,7 +19,7 @@ Company Users are the users who you will grant access to Bric.
     },
     {
       "id": 983044855,
-      "link": "http://api.getbric.com/v1/company_users/983044855",
+      "link": "https://api.getbric.com/v1/company_users/983044855",
       "user": {
         "email": "test@test.com"
       },
@@ -29,7 +29,7 @@ Company Users are the users who you will grant access to Bric.
     },
     {
       "id": 983044863,
-      "link": "http://api.getbric.com/v1/company_users/983044863",
+      "link": "https://api.getbric.com/v1/company_users/983044863",
       "user": {
         "email": "pm@test.com"
       },
@@ -40,7 +40,7 @@ Company Users are the users who you will grant access to Bric.
     },
     {
       "id": 983044862,
-      "link": "http://api.getbric.com/v1/company_users/983044862",
+      "link": "https://api.getbric.com/v1/company_users/983044862",
       "user": {
         "email": "reports@test.com"
       },
@@ -71,7 +71,7 @@ Otherwise, you will see:
 {
   "company_users": {
     "id": 983044863,
-    "link": "http://api.getbric.com/v1/company_users/983044863",
+    "link": "https://api.getbric.com/v1/company_users/983044863",
     "user": {
       "email": "pm@test.com"
     },
@@ -91,7 +91,7 @@ Otherwise, you will see:
 {
   "company_users": {
     "id": 983044863,
-    "link": "http://api.getbric.com/v1/company_users/983044863",
+    "link": "https://api.getbric.com/v1/company_users/983044863",
     "user": {
       "email": "pm@test.com"
     },
@@ -114,7 +114,7 @@ Otherwise, you will see:
 {
   "company_users": {
     "id": 983044863,
-    "link": "http://api.getbric.com/v1/company_users/983044863",
+    "link": "https://api.getbric.com/v1/company_users/983044863",
     "user": {
       "email": "pm@test.com"
     },
@@ -134,7 +134,7 @@ Otherwise, you will see:
 {
   "company_users": {
     "id": 983044863,
-    "link": "http://api.getbric.com/v1/company_users/983044863",
+    "link": "https://api.getbric.com/v1/company_users/983044863",
     "user": {
       "email": "pm@test.com"
     },
