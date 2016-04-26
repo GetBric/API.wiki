@@ -14,22 +14,22 @@ Project Times are times that you want to assign to your timesheet.  You will pic
   "project_times": [
     {
       "id": 2,
-      "link": "http://api.getbric.com/v1/project_times/2",
+      "link": "https://api.getbric.com/v1/project_times/2",
       "person": {
         "id": 1062390216,
-        "link": "http://api.getbric.com/v1/people/1062390216",
+        "link": "https://api.getbric.com/v1/people/1062390216",
         "first_name": "Glenn",
         "last_name": "Quagmire",
         "email": "glenn@test.com"
       },
       "project": {
         "id": 1052037175,
-        "link": "http://api.getbric.com/v1/projects/1052037168",
+        "link": "https://api.getbric.com/v1/projects/1052037168",
         "name": "Homepage Redesign"
       },
       "person_role": {
         "id": 374648174,
-        "link": "http://api.getbric.com/v1/person_roles/638205575",
+        "link": "https://api.getbric.com/v1/person_roles/638205575",
         "name": "Engagement Manager"
       },
       "minutes": 139,
@@ -43,14 +43,14 @@ Project Times are times that you want to assign to your timesheet.  You will pic
       "link": "http://api.getbric.com/v1/project_times/8",
       "person": {
         "id": 1062390216,
-        "link": "http://api.getbric.com/v1/people/1062390216",
+        "link": "https://api.getbric.com/v1/people/1062390216",
         "first_name": "Glenn",
         "last_name": "Quagmire",
         "email": "glenn@test.com"
       },
       "project": {
         "id": 1052037175,
-        "link": "http://api.getbric.com/v1/projects/1052037168",
+        "link": "https://api.getbric.com/v1/projects/1052037168",
         "name": "Homepage Redesign"
       },
       "person_role": {
@@ -82,22 +82,22 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 {
   "project_times": {
     "id": 222,
-    "link": "http://api.getbric.com/v1/project_times/222",
+    "link": "https://api.getbric.com/v1/project_times/222",
     "person": {
       "id": 1062390216,
-      "link": "http://api.getbric.com/v1/people/1062390216",
+      "link": "https://api.getbric.com/v1/people/1062390216",
       "first_name": "Glenn",
       "last_name": "Quagmire",
       "email": "glenn@test.com"
     },
     "project": {
       "id": 1052037175,
-      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "link": "https://api.getbric.com/v1/projects/1052037168",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "link": "https://api.getbric.com/v1/person_roles/1018350795",
       "name": "Engagement Manager"
     },
     "minutes": 33,
@@ -117,22 +117,22 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 {
   "project_times": {
     "id": 222,
-    "link": "http://api.getbric.com/v1/project_times/222",
+    "link": "https://api.getbric.com/v1/project_times/222",
     "person": {
       "id": 1062390216,
-      "link": "http://api.getbric.com/v1/people/1062390216",
+      "link": "https://api.getbric.com/v1/people/1062390216",
       "first_name": "Glenn",
       "last_name": "Quagmire",
       "email": "glenn@test.com"
     },
     "project": {
       "id": 1052037175,
-      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "link": "https://api.getbric.com/v1/projects/1052037168",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "link": "https://api.getbric.com/v1/person_roles/1018350795",
       "name": "Engagement Manager"
     },
     "minutes": 33,
@@ -158,7 +158,7 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 {
   "project_times": {
     "id": 222,
-    "link": "http://api.getbric.com/v1/project_times/222",
+    "link": "https://api.getbric.com/v1/project_times/222",
     "person": {
       "id": 1062390216,
       "link": "http://api.getbric.com/v1/people/1062390216",
@@ -168,12 +168,12 @@ Project Times are times that you want to assign to your timesheet.  You will pic
     },
     "project": {
       "id": 1052037175,
-      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "link": "https://api.getbric.com/v1/projects/1052037168",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "link": "https://api.getbric.com/v1/person_roles/1018350795",
       "name": "Engagement Manager"
     },
     "minutes": 49,
@@ -193,22 +193,22 @@ Project Times are times that you want to assign to your timesheet.  You will pic
 {
   "project_times": {
     "id": 222,
-    "link": "http://api.getbric.com/v1/project_times/222",
+    "link": "https://api.getbric.com/v1/project_times/222",
     "person": {
       "id": 1062390216,
-      "link": "http://api.getbric.com/v1/people/1062390216",
+      "link": "https://api.getbric.com/v1/people/1062390216",
       "first_name": "Glenn",
       "last_name": "Quagmire",
       "email": "glenn@test.com"
     },
     "project": {
       "id": 1052037175,
-      "link": "http://api.getbric.com/v1/projects/1052037168",
+      "link": "https://api.getbric.com/v1/projects/1052037168",
       "name": "Homepage Redesign"
     },
     "person_role": {
       "id": 374648174,
-      "link": "http://api.getbric.com/v1/person_roles/1018350795",
+      "link": "https://api.getbric.com/v1/person_roles/1018350795",
       "name": "Engagement Manager"
     },
     "minutes": 33,
