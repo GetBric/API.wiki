@@ -7,31 +7,31 @@
   "project_types": [
     {
       "id": 50,
-      "link": "http://api.getbric.com/v1/project_types/50",
+      "link": "https://api.getbric.com/v1/project_types/50",
       "name": "Advertising",
       "billable": true,
       "projects": [
         {
           "id": 1052037201,
-          "link": "http://api.getbric.com/v1/projects/1052037201",
+          "link": "https://api.getbric.com/v1/projects/1052037201",
           "name": "Summer Ad Campaign",
           "code": "D-431",
           "description": "3 TV spots, 2 Radio spots",
           "client": {
             "id": 1070822794,
-            "link": "http://api.getbric.com/v1/clients/1070822794",
+            "link": "https://api.getbric.com/v1/clients/1070822794",
             "name": "MLB.com"
           }
         },
         {
           "id": 1052037202,
-          "link": "http://api.getbric.com/v1/projects/1052037202",
+          "link": "https://api.getbric.com/v1/projects/1052037202",
           "name": "Fall Ad Campaign",
           "code": "D-432",
           "description": "2 TV spots, 1 Radio spot",
           "client": {
             "id": 1070822794,
-            "link": "http://api.getbric.com/v1/clients/1070822794",
+            "link": "https://api.getbric.com/v1/clients/1070822794",
             "name": "MLB.com"
           }
         }
@@ -41,19 +41,19 @@
     },
     {
       "id": 38,
-      "link": "http://api.getbric.com/v1/project_types/38",
+      "link": "https://api.getbric.com/v1/project_types/38",
       "name": "In-house",
       "billable": false,
       "projects": [
         {
           "id": 1052037177,
-          "link": "http://api.getbric.com/v1/projects/1052037177",
+          "link": "https://api.getbric.com/v1/projects/1052037177",
           "name": "Internal website redesign",
           "code": "IH-40",
           "description": "bring up our internal website to 21st century design principles",
           "client": {
             "id": 1070822781,
-            "link": "http://api.getbric.com/v1/clients/1070822781",
+            "link": "https://api.getbric.com/v1/clients/1070822781",
             "name": "snails inc."
           }
         }
@@ -77,7 +77,7 @@
 {
   "project_types": {
     "id": 57,
-    "link": "http://api.getbric.com/v1/project_types/57",
+    "link": "https://api.getbric.com/v1/project_types/57",
     "name": "Marketing Blitz",
     "billable": true,
     "projects": [],
@@ -95,31 +95,31 @@
 {
   "project_types": {
     "id": 36,
-    "link": "http://api.getbric.com/v1/project_types/36",
+    "link": "https://api.getbric.com/v1/project_types/36",
     "name": "Advertising",
     "billable": true,
     "projects": [
       {
         "id": 1052037201,
-        "link": "http://api.getbric.com/v1/projects/1052037201",
+        "link": "https://api.getbric.com/v1/projects/1052037201",
         "name": "Summer Ad Campaign",
         "code": "D-431",
         "description": "3 TV spots, 2 Radio spot",
         "client": {
           "id": 1070822794,
-          "link": "http://api.getbric.com/v1/clients/1070822794",
+          "link": "https://api.getbric.com/v1/clients/1070822794",
           "name": "MLB.com"
         }
       },
       {
         "id": 1052037202,
-        "link": "http://api.getbric.com/v1/projects/1052037202",
+        "link": "https://api.getbric.com/v1/projects/1052037202",
         "name": "Fall Ad Campaign",
         "code": "D-432",
         "description": "2 TV spots, 1 Radio spot",
         "client": {
           "id": 1070822794,
-          "link": "http://api.getbric.com/v1/clients/1070822794",
+          "link": "https://api.getbric.com/v1/clients/1070822794",
           "name": "MLB.com"
         }
       }
@@ -141,31 +141,31 @@
 {
   "project_types": {
     "id": 36,
-    "link": "http://api.getbric.com/v1/project_types/36",
+    "link": "https://api.getbric.com/v1/project_types/36",
     "name": "Advertising",
     "billable": true,
     "projects": [
       {
         "id": 1052037201,
-        "link": "http://api.getbric.com/v1/projects/1052037201",
+        "link": "https://api.getbric.com/v1/projects/1052037201",
         "name": "Summer Ad Campaign",
         "code": "D-431",
         "description": "3 TV spots, 2 Radio spot",
         "client": {
           "id": 1070822794,
-          "link": "http://api.getbric.com/v1/clients/1070822794",
+          "link": "https://api.getbric.com/v1/clients/1070822794",
           "name": "MLB.com"
         }
       },
       {
         "id": 1052037202,
-        "link": "http://api.getbric.com/v1/projects/1052037202",
+        "link": "https://api.getbric.com/v1/projects/1052037202",
         "name": "Fall Ad Campaign",
         "code": "D-432",
         "description": "2 TV spots, 1 Radio spot",
         "client": {
           "id": 1070822794,
-          "link": "http://api.getbric.com/v1/clients/1070822794",
+          "link": "https://api.getbric.com/v1/clients/1070822794",
           "name": "MLB.com"
         }
       }
@@ -184,31 +184,31 @@
 {
   "project_types": {
     "id": 36,
-    "link": "http://api.getbric.com/v1/project_types/36",
+    "link": "https://api.getbric.com/v1/project_types/36",
     "name": "Advertising",
     "billable": true,
     "projects": [
       {
         "id": 1052037201,
-        "link": "http://api.getbric.com/v1/projects/1052037201",
+        "link": "https://api.getbric.com/v1/projects/1052037201",
         "name": "Summer Ad Campaign",
         "code": "D-431",
         "description": "3 TV spots, 2 Radio spot",
         "client": {
           "id": 1070822794,
-          "link": "http://api.getbric.com/v1/clients/1070822794",
+          "link": "https://api.getbric.com/v1/clients/1070822794",
           "name": "MLB.com"
         }
       },
       {
         "id": 1052037202,
-        "link": "http://api.getbric.com/v1/projects/1052037202",
+        "link": "https://api.getbric.com/v1/projects/1052037202",
         "name": "Fall Ad Campaign",
         "code": "D-432",
         "description": "2 TV spots, 1 Radio spot",
         "client": {
           "id": 1070822794,
-          "link": "http://api.getbric.com/v1/clients/1070822794",
+          "link": "https://api.getbric.com/v1/clients/1070822794",
           "name": "MLB.com"
         }
       }
