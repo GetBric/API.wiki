@@ -27,19 +27,19 @@
     "clients": [
       {
         "id": 1070822778,
-        "link": "http://api.getbric.com/v1/clients/1070822778",
+        "link": "https://api.getbric.com/v1/clients/1070822778",
         "name": "Yahoo"
       },
       {
         "id": 1070822808,
-        "link": "http://api.getbric.com/v1/clients/1070822808",
+        "link": "https://api.getbric.com/v1/clients/1070822808",
         "name": "Amazon"
       }
     ],
     "people": [
       {
         "id": 1062390218,
-        "link": "http://api.getbric.com/v1/people/1062390218",
+        "link": "https://api.getbric.com/v1/people/1062390218",
         "first_name": "Glemn",
         "last_name": "Quagmire",
         "email": "glenn@test.com",
@@ -47,13 +47,13 @@
       },
       {
         "id": 1062390222,
-        "link": "http://api.getbric.com/v1/people/1062390222",
+        "link": "https://api.getbric.com/v1/people/1062390222",
         "first_name": "Guy",
         "last_name": "Fawkes",
         "email": "guy@test.com",
         "person_role": {
           "id": 374648174,
-          "link": "http://api.getbric.com/v1/person_roles/374648174",
+          "link": "https://api.getbric.com/v1/person_roles/374648174",
           "name": "Engagement Manager"
         }
       }
@@ -61,12 +61,12 @@
     "person_roles": [
       {
         "id": 374648174,
-        "link": "http://api.getbric.com/v1/person_roles/374648174",
+        "link": "https://api.getbric.com/v1/person_roles/374648174",
         "name": "Engagement Manager"
       },
       {
         "id": 51848956,
-        "link": "http://api.getbric.com/v1/person_roles/51848956",
+        "link": "https://api.getbric.com/v1/person_roles/51848956",
         "name": "Project Manager"
       }
     ],
@@ -78,7 +78,7 @@
         "code": "RD-456",
         "client": {
           "id": 1070822778,
-          "link": "http://api.getbric.com/v1/clients/1070822778",
+          "link": "https://api.getbric.com/v1/clients/1070822778",
           "name": "Yahoo"
         },
         "project_type": {
@@ -95,7 +95,7 @@
         "code": "D-987",
         "client": {
           "id": 1070822808,
-          "link": "http://api.getbric.com/v1/clients/1070822808",
+          "link": "https://api.getbric.com/v1/clients/1070822808",
           "name": "Amazon"
         },
         "project_type": {
