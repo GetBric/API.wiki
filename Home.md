@@ -4,4 +4,4 @@ All API routes use the 'api' subdomain and a version number, so you will route r
  
 Every API user will need to create a token that will then be used in all subsequent requests.  Click Tokens on the menu to your right to get started.
 
-For help or bug reports, contact mark@getbric.com
+For help or bug reports, contact jhaas@getbric.com
